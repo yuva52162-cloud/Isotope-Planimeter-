@@ -1,0 +1,1 @@
+Performance: one Canvas context, a small particle set and requestAnimationFrame keep the game lightweight. Pixel ratio is capped at 2. No external runtime libraries are required.
