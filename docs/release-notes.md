@@ -1,0 +1,1 @@
+Initial release: two levels, grid-snapped polygon tracing, exact area calculation, undo/close/restart, decay particles, thermal phases, responsive layout and GitHub Pages workflow.
