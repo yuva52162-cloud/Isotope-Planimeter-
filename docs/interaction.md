@@ -1,0 +1,1 @@
+Interaction: pointer coordinates are converted to grid coordinates and snapped to intersections. Ordered vertices form a polygon; selecting the first point closes the route.
