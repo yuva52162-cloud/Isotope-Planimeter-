@@ -1,0 +1,2 @@
+# Level 2 — Quantum Containment
+A violet/cyan finale chamber. Target area: 18 u². Drifting decay particles interfere with nearby vertex placement. Thermal phases alternate between expansion and contraction.
