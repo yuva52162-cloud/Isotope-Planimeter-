@@ -1,0 +1,1 @@
+The cyclotron chamber, boundary wheel, thermal cycle and decay trails provide a science-inspired setting. Rules are simplified for a short educational game.
