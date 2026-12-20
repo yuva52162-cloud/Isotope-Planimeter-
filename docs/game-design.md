@@ -1,0 +1,2 @@
+# Game Design
+Players operate a planimeter rig to trace a closed polygon around a containment cell. Success requires the exact target area. The two rings teach precision first, then add hazards and environmental cycles.
