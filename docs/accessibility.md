@@ -1,0 +1,2 @@
+# Accessibility
+Readable labels, high contrast, visible button text, responsive sizing and touch pointer input support different devices. Status values are written as text, not communicated by colour alone.
