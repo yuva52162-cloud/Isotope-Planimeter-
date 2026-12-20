@@ -1,0 +1,1 @@
+Known limitations: this is 2D Canvas with 3D-inspired effects, not WebGL. Multiple polygon shapes can satisfy the same target area. Particle trails are gameplay hazards, not scientific data.
