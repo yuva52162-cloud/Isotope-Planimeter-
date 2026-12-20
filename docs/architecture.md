@@ -1,0 +1,2 @@
+# Architecture
+index.html contains the interface, style.css handles responsive presentation, and game.js owns canvas rendering, pointer input, state, collision checks, area calculation, particles and level transitions. GitHub Actions deploys the root folder.
