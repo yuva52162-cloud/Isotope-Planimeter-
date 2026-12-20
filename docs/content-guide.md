@@ -1,0 +1,1 @@
+Content guide: use concise instrument terms—calibration, containment, boundary, trace, area and stability. Cyan means route, violet means decay, gold marks the first vertex, navy is the chamber.
