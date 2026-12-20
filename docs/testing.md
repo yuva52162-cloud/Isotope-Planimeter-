@@ -1,0 +1,2 @@
+# Manual Test Plan
+Check intro start, vertex placement, undo, polygon closure, exact-area success, mismatch feedback, restart, Level 2 particles, thermal phase changes, stability loss and narrow-screen layout.
