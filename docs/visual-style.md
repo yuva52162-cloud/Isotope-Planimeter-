@@ -1,0 +1,2 @@
+# Visual Style
+Deep navy chamber, cyan instrument traces, violet particle hazards and gold starting markers. Gradients, translucent panels, glow and scale animation provide dimensional 3D-inspired styling in a 2D Canvas scene.
