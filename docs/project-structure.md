@@ -1,0 +1,1 @@
+Project structure: index.html—screens and HUD; style.css—theme; game.js—game engine; .github/workflows/pages.yml—deployment; docs/—design and test notes.
