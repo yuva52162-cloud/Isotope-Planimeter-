@@ -1,0 +1,1 @@
+Deployment: open Settings → Pages and choose GitHub Actions. Check Actions for a successful deployment, then visit https://yuva52162-cloud.github.io/Isotope-Planimeter-/ .
