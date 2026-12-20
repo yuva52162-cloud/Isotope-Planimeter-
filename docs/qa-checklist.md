@@ -1,0 +1,1 @@
+QA checklist: start intro; add grid vertices; undo; close trace; verify target area; advance to Level 2; observe moving particles and thermal labels; test stability loss; restart; verify phone layout.
