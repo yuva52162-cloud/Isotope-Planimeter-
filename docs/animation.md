@@ -1,0 +1,1 @@
+Animation: requestAnimationFrame updates drifting particles and thermal scale pulses. Canvas gradients and shadows add dimensional depth without external assets.
