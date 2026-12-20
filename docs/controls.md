@@ -1,0 +1,2 @@
+# Controls
+Click/tap grid intersections to add vertices. Click the starting point or press Close Trace to close the polygon. Undo removes the last vertex. Restart resets the level. A route needs at least three points.
