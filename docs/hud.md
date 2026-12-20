@@ -1,0 +1,2 @@
+# HUD
+The instrument panel displays enclosed area, target area, stability and thermal phase. The mission text explains the current objective and contextual messages explain interference or area mismatch.
