@@ -1,0 +1,2 @@
+# Learning Objectives
+Practise coordinate grids, polygon tracing, enclosed area and the shoelace method. Targets are 12 and 18 square units. The isotope theme is an educational metaphor rather than a scientific lab simulator.
